@@ -4,7 +4,7 @@
 
 - 🌱 I’m currently learning **Python and Javascript frameworks**
 
-- 📫 How to reach me **itsadi22.zil@ud.me**
+- 📫 How to reach me **adityamondkar111@gmail.com**
 
 <center>
 <p>&nbsp;<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=itsadi22&show_icons=true&locale=en" alt="itsadi22" /></p>

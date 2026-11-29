@@ -1,9 +1,9 @@
-****************<h1 align="center">Hi 👋, I'm Aditya Mondkar</h1>
-<h3 align="center">A passionate developer from India</h3>
+<h1 align="center">Hi 👋, I'm Aditya Mondkar</h1>
+<h3 align="center">A Cyber Security enthusiast from India</h3>
 
 
 # 💫 About Me:
-I'm a cyber security intern
+Currently working as an intern at Maharashtra Cyber
 
 
 ## 🌐 Socials:
